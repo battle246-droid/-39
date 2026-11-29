@@ -1,6 +1,13 @@
 {
   "version": 2,
   "skills": {
+    "doc-coauthoring": {
+      "source": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "sourceType": "github",
+      "skillPath": "skills/doc-coauthoring/SKILL.md",
+      "computedHash": "d32facc16a25b47a21a90e79c1e6c072d342a9e41b595b58b86f869ff33ccc26"
+    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "commit": "e7fd0e9e52f029fe87729d8185cb8caf7049f678",
