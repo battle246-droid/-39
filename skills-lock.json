@@ -8,6 +8,13 @@
       "skillPath": "skills/agent-browser/SKILL.md",
       "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20"
     },
+    "ai-video-generation": {
+      "source": "101-skills/superpowers",
+      "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+      "sourceType": "github",
+      "skillPath": "tools/video/ai-video-generation/SKILL.md",
+      "computedHash": "b56dc538acd6d2714f1413784ac302929a042ea3bab494c050b42405a10c86ac"
+    },
     "design-mobile-apps": {
       "source": "designed-by-ai/skills",
       "commit": "03c20aec6dcedb5fabfb03dc37982eb52ef19ed6",
