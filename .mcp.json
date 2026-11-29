@@ -13,6 +13,10 @@
     "canva": {
       "type": "http",
       "url": "https://mcp.canva.com/mcp"
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
     }
   }
 }
