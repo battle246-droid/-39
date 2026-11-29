@@ -36,6 +36,13 @@
       "skillPath": "skills/find-skills/SKILL.md",
       "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f"
     },
+    "hyperframes-cli": {
+      "source": "heygen-com/hyperframes",
+      "commit": "b974158e827f773769ca13933735e442ab3ad23b",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "computedHash": "6efc9093486f52f30e578a91f597d8b8a9b07bb29ec639487d811e5097c2fcc6"
+    },
     "pdf": {
       "source": "anthropics/skills",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
