@@ -57,6 +57,13 @@
       "skillPath": "skills/pdf/SKILL.md",
       "computedHash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200"
     },
+    "reddit-automation": {
+      "source": "flowkit-labs/skills",
+      "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+      "sourceType": "github",
+      "skillPath": "reddit-automation/SKILL.md",
+      "computedHash": "fe648e89e912b54987aa6779db8c3911e94db9c982bcb47f28a323d3babe0004"
+    },
     "vercel-react-best-practices": {
       "source": "vercel-labs/agent-skills",
       "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
